@@ -1,0 +1,200 @@
+{
+  "brand": "Myfashion.lb",
+  "contactMode": "whatsapp",
+  "phone": "96171058259",
+  "displayPhone": "+961 71 058 259",
+  "instagram": "https://www.instagram.com/myfashion.lb/",
+  "hours": "Confirm current shop hours with the team",
+  "hero": "/images/photo-47243d54b7c918c6.jpg",
+  "story": "/images/photo-8549ad713ea338f5.jpg",
+  "galleryImages": [
+    "/images/photo-8c5c711edab0d76b.jpg",
+    "/images/photo-9b4c3b13bf0314d5.jpg",
+    "/images/photo-ec313fc8cbf56f53.jpg",
+    "/images/photo-17a8269bb584d937.jpg",
+    "/images/photo-19ed40271539a769.jpg",
+    "/images/photo-29787c91bd07992a.jpg",
+    "/images/photo-8549ad713ea338f5.jpg",
+    "/images/photo-4c4a6a952d043d75.jpg",
+    "/images/photo-47243d54b7c918c6.jpg",
+    "/images/photo-38c14e6c935f0ee9.jpg",
+    "/images/photo-a0035e1bccfe97a5.jpg",
+    "/images/photo-94908eaaf7b5cada.jpg"
+  ],
+  "products": [
+    {
+      "id": "blue-floral-slit-dress",
+      "name": "Blue Floral Slit Dress",
+      "collection": "Dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A light blue floral-print fitted dress with thin straps and a leg opening, shown in a styled portrait. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-8c5c711edab0d76b.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/p/Cr_sINqrzNT/"
+    },
+    {
+      "id": "black-trimmed-dress",
+      "name": "Black Trimmed Dress",
+      "collection": "Dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A black fitted dress with thin straps, pale edging at the neckline and a leg opening. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-9b4c3b13bf0314d5.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/p/CsPOanFrU5d/"
+    },
+    {
+      "id": "pink-floral-dress",
+      "name": "Pink Floral Dress",
+      "collection": "Dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A pink floral-print dress with thin straps and a fitted knee-length-looking silhouette. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-ec313fc8cbf56f53.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/p/CuSQFIpLWS9/"
+    },
+    {
+      "id": "decorated-blue-jeans",
+      "name": "Decorated Blue Jeans",
+      "collection": "Denim",
+      "audience": "The edit",
+      "family": "",
+      "description": "Blue wide-leg jeans with scattered small decorative details, shown with a white top. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-17a8269bb584d937.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/p/DgCjQHSDYrv/"
+    },
+    {
+      "id": "brown-casual-coordinates",
+      "name": "Brown Casual Coordinates",
+      "collection": "Coordinated looks",
+      "audience": "The edit",
+      "family": "",
+      "description": "A brown long-sleeved casual top and matching-looking trousers shown on a hanger and in a styling image. Confirm whether the pieces are offered together. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-19ed40271539a769.jpg",
+        "/images/photo-29787c91bd07992a.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/reel/DgCRu4htCz_/"
+    },
+    {
+      "id": "pink-v-neck-knit",
+      "name": "Pink V-Neck Knit",
+      "collection": "Knitwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A pale pink long-sleeved V-neck knit with a relaxed shape. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-8549ad713ea338f5.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/p/DgCQTRujWA2/"
+    },
+    {
+      "id": "zebra-pattern-jacket",
+      "name": "Zebra Pattern Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A black and pale zebra-pattern jacket with a dark collar, styled over a short black outfit. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-4c4a6a952d043d75.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/p/DgCPpRpDeJN/"
+    },
+    {
+      "id": "long-black-coat",
+      "name": "Long Black Coat",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A long black collared coat shown over a coordinated black outfit. This reference is for the coat. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-47243d54b7c918c6.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/p/DgBCtFiDdXJ/"
+    },
+    {
+      "id": "dark-bomber-jacket",
+      "name": "Dark Bomber Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A dark zip-front bomber-style jacket with gathered edges, displayed alongside a white outfit. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-38c14e6c935f0ee9.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/reel/DgA_zL5NEUv/"
+    },
+    {
+      "id": "taupe-two-button-blazer",
+      "name": "Taupe Two-Button Blazer",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A pale taupe two-button blazer with a notched collar and flap pockets, shown on a hanger and in a mirror styling view. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-a0035e1bccfe97a5.jpg",
+        "/images/photo-94908eaaf7b5cada.jpg"
+      ],
+      "source": "https://www.instagram.com/myfashion.lb/reel/DgAmCk1O8LV/"
+    }
+  ],
+  "services": [],
+  "branches": []
+}

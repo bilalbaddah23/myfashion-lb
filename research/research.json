@@ -1,0 +1,300 @@
+{
+  "brand": "Myfashion.lb",
+  "handle": "myfashion.lb",
+  "instagram": "https://www.instagram.com/myfashion.lb/",
+  "contactMode": "whatsapp",
+  "phone": "96171058259",
+  "displayPhone": "+961 71 058 259",
+  "followersDisplay": "43.5K",
+  "followersObserved": 43500,
+  "latestVisiblePost": "2026-11-22",
+  "researchDate": "2026-11-26",
+  "profileObservedDate": "2026-11-22",
+  "profileBio": "Log In\nSign Up\nmyfashion.lb\n43.5K followers\n3,554 following\nMyfashion.lb\n▪️Online Shop in Lebanon\n▫️Worldwide Shipping 🌍\n▪️Cash On Delivery\n▫️Delivery in few days\nFor Your Orders whatsapp—> 71058259 or 76807653 @myfashion.lb\nFeedback⭐️\nFeedback\nReal Pics\n",
+  "bioLinks": [],
+  "branches": [],
+  "about": "Myfashion.lb is an online fashion shop in Lebanon. Browse its photographed collection references, save favourite looks and prepare an enquiry for the shop to confirm prices, sizes and current availability.",
+  "hours": "Confirm current shop hours with the team",
+  "heroImage": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/09.jpg",
+  "storyImage": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/07.jpg",
+  "galleryImages": [
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/01.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/02.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/03.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/04.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/05.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/06.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/07.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/08.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/09.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/10.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/11.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/12.jpg"
+  ],
+  "products": [
+    {
+      "id": "blue-floral-slit-dress",
+      "name": "Blue Floral Slit Dress",
+      "category": "Dresses",
+      "description": "A light blue floral-print fitted dress with thin straps and a leg opening, shown in a styled portrait. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/01.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/p/Cr_sINqrzNT/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/p/Cr_sINqrzNT/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "black-trimmed-dress",
+      "name": "Black Trimmed Dress",
+      "category": "Dresses",
+      "description": "A black fitted dress with thin straps, pale edging at the neckline and a leg opening. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/02.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/p/CsPOanFrU5d/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/p/CsPOanFrU5d/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "pink-floral-dress",
+      "name": "Pink Floral Dress",
+      "category": "Dresses",
+      "description": "A pink floral-print dress with thin straps and a fitted knee-length-looking silhouette. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/03.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/p/CuSQFIpLWS9/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/p/CuSQFIpLWS9/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "decorated-blue-jeans",
+      "name": "Decorated Blue Jeans",
+      "category": "Denim",
+      "description": "Blue wide-leg jeans with scattered small decorative details, shown with a white top. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/04.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/p/DgCjQHSDYrv/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/p/DgCjQHSDYrv/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "brown-casual-coordinates",
+      "name": "Brown Casual Coordinates",
+      "category": "Coordinated looks",
+      "description": "A brown long-sleeved casual top and matching-looking trousers shown on a hanger and in a styling image. Confirm whether the pieces are offered together. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/05.jpg",
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/06.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/reel/DgCRu4htCz_/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/reel/DgCRu4htCz_/",
+        "https://www.instagram.com/myfashion.lb/p/DgCRr8XNqYN/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "pink-v-neck-knit",
+      "name": "Pink V-Neck Knit",
+      "category": "Knitwear",
+      "description": "A pale pink long-sleeved V-neck knit with a relaxed shape. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/07.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/p/DgCQTRujWA2/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/p/DgCQTRujWA2/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "zebra-pattern-jacket",
+      "name": "Zebra Pattern Jacket",
+      "category": "Jackets",
+      "description": "A black and pale zebra-pattern jacket with a dark collar, styled over a short black outfit. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/08.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/p/DgCPpRpDeJN/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/p/DgCPpRpDeJN/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "long-black-coat",
+      "name": "Long Black Coat",
+      "category": "Jackets",
+      "description": "A long black collared coat shown over a coordinated black outfit. This reference is for the coat. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/09.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/p/DgBCtFiDdXJ/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/p/DgBCtFiDdXJ/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "dark-bomber-jacket",
+      "name": "Dark Bomber Jacket",
+      "category": "Jackets",
+      "description": "A dark zip-front bomber-style jacket with gathered edges, displayed alongside a white outfit. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/10.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/reel/DgA_zL5NEUv/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/reel/DgA_zL5NEUv/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "taupe-two-button-blazer",
+      "name": "Taupe Two-Button Blazer",
+      "category": "Jackets",
+      "description": "A pale taupe two-button blazer with a notched collar and flap pockets, shown on a hanger and in a mirror styling view. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/11.jpg",
+        "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/12.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/myfashion.lb/reel/DgAmCk1O8LV/",
+      "sourcePosts": [
+        "https://www.instagram.com/myfashion.lb/reel/DgAmCk1O8LV/",
+        "https://www.instagram.com/myfashion.lb/p/DgAl0qWDnkW/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    }
+  ],
+  "websiteCheck": {
+    "result": "No matching independent official website found in reviewed sources",
+    "primary": "Saved primary Instagram profile and links exported on 2026-11-22; no independent shop link appears in this saved export.",
+    "boundedSearches": [
+      "\"myfashion.lb\" \"website\"",
+      "\"myfashion.lb\" \"71058259\" shop"
+    ],
+    "recheckedDate": "2026-11-26",
+    "sources": [
+      "https://www.instagram.com/myfashion.lb/"
+    ],
+    "caveat": "An unlisted website cannot be ruled out. Saved primary profile observations are dated 2026-11-22; search recheck is 2026-11-26."
+  },
+  "contactEvidence": "Saved primary profile explicitly says orders via WhatsApp at 71058259 or 76807653. First number selected; no messages sent.",
+  "priceEvidence": "No exact item-linked USD price is visible in the selected exported images or available saved captions. All price fields remain null. Display Ask for price; do not invent prices.",
+  "imageCaution": "Selected business-published still images include Reel covers and styled imagery where identified by source alt text. They are references, not independently verified product photography, materials, stock or brand authenticity. No video frames were extracted. Names describe visible garments rather than owner-assigned product references.",
+  "imageSources": [
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/01.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/Cr_sINqrzNT/",
+      "alt": "Photo by Myfashion.lb on May 08, 2023.",
+      "sha256": "8409f3075ba4378be1f903053299d6cd722fd11b1a65b5e56f753439df8076d1"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/02.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/CsPOanFrU5d/",
+      "alt": "Photo by Myfashion.lb on May 14, 2023.",
+      "sha256": "90a9642df3a91078943ad6c5dc806e4d3542148891510bbbf43cde20fc2c9b56"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/03.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/CuSQFIpLWS9/",
+      "alt": "Photo by Myfashion.lb on July 04, 2023.",
+      "sha256": "d9b595ac484aebc6ec7939fb4f6cb4218af7a22d8e92a69446dfe63d43742d53"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/04.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/DgCjQHSDYrv/",
+      "alt": "Photo by Myfashion.lb on November 22, 2026.",
+      "sha256": "9baf4365aed9f5c7f43270560573af751712b7082427a16a787bdda3555f9789"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/05.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/reel/DgCRu4htCz_/",
+      "alt": "Video by Myfashion.lb on November 21, 2026. May be an image of clothes hanger, parka, sweatsuit, top and text.",
+      "sha256": "85cd0468f558004f73d618c694b07c5cb14217d9c56f0a42282d26df2af060ac"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/06.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/DgCRr8XNqYN/",
+      "alt": "Photo by Myfashion.lb on November 21, 2026. May be an image of sleepwear, fur coat, turtleneck, sweatsuit, parka and text.",
+      "sha256": "83f7b19c3938f31116d9e55b138a0341ed2ac315f8c94964093263dc9ea6f80a"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/07.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/DgCQTRujWA2/",
+      "alt": "Photo by Myfashion.lb on November 21, 2026.",
+      "sha256": "3682eba838f24f570121770d896d66edccfeda6e5163d24c34e0c90bca6e5d78"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/08.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/DgCPpRpDeJN/",
+      "alt": "Photo by Myfashion.lb on November 21, 2026.",
+      "sha256": "4c6d01a36af1497e45ed5cbb9b78f11d25d6eec9ac71d90db69fb9f93458aac4"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/09.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/DgBCtFiDdXJ/",
+      "alt": "Photo by Myfashion.lb on November 21, 2026.",
+      "sha256": "fe41553ce21557e43bfb3f8793f7859b0d7ae2276a9a86bfdfb8f4b7eaad9542"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/10.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/reel/DgA_zL5NEUv/",
+      "alt": "Video by Myfashion.lb on November 21, 2026. May be an image of leather, coat, jacket and text.",
+      "sha256": "f0f803272485b63dc1b987eac38a8fade2b804acc9f08b41f3e134ec44c04b99"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/11.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/reel/DgAmCk1O8LV/",
+      "alt": "Video by Myfashion.lb on November 21, 2026. May be an image of overcoat, suit, blazer, jacket, wool and text.",
+      "sha256": "06e1cf9a1ba347941cab6a87f560ee5503e3cc146738ab48b943373c8da57063"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/myfashion-lb/assets/12.jpg",
+      "post": "https://www.instagram.com/myfashion.lb/p/DgAl0qWDnkW/",
+      "alt": "Photo by Myfashion.lb on November 21, 2026.",
+      "sha256": "b9c3418ded2292c1b04c25f7c167ff98cbd91a6f5528af7d063289e4fd5025e6"
+    }
+  ]
+}
